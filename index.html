@@ -1,0 +1,48 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Panel Mario · Proyectos</title><meta name="theme-color" content="#070b14"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg"><style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#1d4ed855,transparent),radial-gradient(700px 400px at -10% 20%,#05966933,transparent),#070b14;color:#eef2ff;min-height:100vh}
+a{color:#93c5fd;text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:18px 16px 90px}
+header{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;flex-wrap:wrap}.logo{font-size:28px;font-weight:900;letter-spacing:-.03em}.logo span{color:#60a5fa}.sub{color:#a8b3cf;margin-top:4px}.pill{background:#111827cc;border:1px solid #ffffff1f;border-radius:999px;padding:8px 12px;color:#cbd5e1;font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.card{background:linear-gradient(160deg,#121a2d,#0b1120);border:1px solid #ffffff1a;border-radius:20px;padding:16px;box-shadow:0 18px 50px #0006}.kpi b{font-size:30px;display:block}.kpi small{color:#94a3b8}
+.grid{display:grid;grid-template-columns:1.2fr .8fr;gap:12px}h2{font-size:17px;margin:0 0 12px}.bar-row{display:grid;grid-template-columns:130px 1fr 64px;gap:10px;align-items:center;margin:9px 0;font-size:13px}.bar{height:10px;background:#1e293b;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 12px}input,select{background:#0f172a;border:1px solid #ffffff26;color:#fff;border-radius:12px;padding:11px 12px;font-size:15px}input{flex:1;min-width:180px}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.project{cursor:pointer;transition:.15s}.project:hover{transform:translateY(-2px);border-color:#60a5fa66}.top{display:flex;justify-content:space-between;gap:8px}.icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:21px;background:#ffffff12}.status{font-size:11px;padding:5px 8px;border-radius:99px;background:#052e22;color:#6ee7b7;height:max-content}.name{font-weight:800;margin:12px 0 2px}.cat,.metric,.next{color:#a8b3cf;font-size:13px}.nums{display:flex;gap:14px;margin:14px 0}.nums b{display:block;font-size:18px}.nums small{color:#94a3b8}.next{border-top:1px solid #ffffff14;padding-top:10px}
+ul{margin:0;padding-left:18px;color:#cbd5e1;line-height:1.55}.task{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #ffffff12}.task small{color:#94a3b8;display:block}.cad{color:#93c5fd;font-size:12px;white-space:nowrap}
+#lock{position:fixed;inset:0;background:#070b14f2;backdrop-filter:blur(12px);display:grid;place-items:center;z-index:20;padding:20px}.lockbox{width:min(380px,100%);text-align:center}.lockbox input{width:100%;text-align:center;margin:14px 0}button{background:#2563eb;color:white;border:0;border-radius:12px;padding:12px 18px;font-weight:800;width:100%}
+dialog{background:#0b1120;color:#eef2ff;border:1px solid #ffffff2a;border-radius:22px;max-width:520px;width:calc(100% - 28px);padding:22px}dialog::backdrop{background:#000a}
+footer{color:#64748b;font-size:12px;margin-top:24px;line-height:1.5}
+@media(max-width:850px){.kpis{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}
+@media(max-width:560px){.projects{grid-template-columns:1fr}.logo{font-size:24px}.bar-row{grid-template-columns:100px 1fr 54px}}
+</style></head><body>
+<div id="lock"><div class="card lockbox"><div class="logo">Panel <span>Mario</span></div><p class="sub">Acceso admin</p><input id="pin" type="password" inputmode="numeric" placeholder="Clave" autocomplete="off"><button onclick="unlock()">Entrar</button><p class="sub" id="lockmsg"></p></div></div>
+<main class="wrap">
+<header><div><div class="logo">Panel <span>Mario</span></div><div class="sub">Todos tus proyectos, ventas e ingresos en un vistazo.</div></div><div class="pill" id="updated">Actualizando…</div></header>
+<section class="kpis" id="kpis"></section>
+<section class="grid"><div class="card"><h2>Ingresos por proyecto</h2><div id="chart"></div></div><div class="card"><h2>Actividad reciente</h2><ul id="activity"></ul></div></section>
+<div class="controls"><input id="q" placeholder="Buscar proyecto…" oninput="render()"><select id="cat" onchange="render()"><option value="">Todas las categorías</option></select><select id="st" onchange="render()"><option value="">Todos los estados</option></select></div>
+<section class="projects" id="projects"></section>
+<section class="card" style="margin-top:12px"><h2>Trabajo diario activo</h2><div id="tasks"></div></section>
+<footer>Datos honestos: 0 o «sin medir» donde no consta. Este panel no guarda contraseñas ni datos sensibles; la clave es solo una pantalla local. Muse actualiza <b>data.json</b> en cada ciclo diario y al momento si entra una venta. Instálalo en el móvil desde «Añadir a pantalla de inicio».</footer>
+</main>
+<dialog id="detail"></dialog>
+<script>
+let D=null;
+const eur=n=>new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR'}).format(n||0);
+function unlock(){if(document.getElementById('pin').value==='admin'||sessionStorage.panel==='1'){sessionStorage.panel='1';document.getElementById('lock').style.display='none'}else document.getElementById('lockmsg').textContent='Clave incorrecta'}
+if(sessionStorage.panel==='1')document.getElementById('lock').style.display='none';
+document.getElementById('pin').addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
+async function load(){const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});D=await r.json();
+document.getElementById('updated').textContent='Actualizado: '+new Date(D.updated_at).toLocaleString('es-ES');
+const sales=D.projects.reduce((a,p)=>a+p.sales,0),rev=D.projects.reduce((a,p)=>a+p.revenue,0),out=D.projects.reduce((a,p)=>a+(p.outreach||0),0);
+document.getElementById('kpis').innerHTML=[[D.projects.length,'proyectos en vivo'],[sales,'ventas totales'],[eur(rev),'dinero generado'],[out,'contactos de venta enviados']].map(x=>`<div class="card kpi"><b>${x[0]}</b><small>${x[1]}</small></div>`).join('');
+const max=Math.max(1,...D.projects.map(p=>p.revenue));
+document.getElementById('chart').innerHTML=D.projects.map(p=>`<div class="bar-row"><span>${p.name.split(' — ')[0]}</span><div class="bar"><i style="width:${p.revenue/max*100}%;background:${p.color}"></i></div><span>${eur(p.revenue)}</span></div>`).join('');
+document.getElementById('activity').innerHTML=D.activity.map(a=>`<li><b>${a.date}</b> · ${a.text}</li>`).join('');
+document.getElementById('tasks').innerHTML=D.tasks.map(t=>`<div class="task"><div><b>${t.name}</b><small>${t.detail}</small></div><span class="cad">${t.cadence}</span></div>`).join('');
+for(const [id,key] of [['cat','category'],['st','status']]){const el=document.getElementById(id);[...new Set(D.projects.map(p=>p[key]))].forEach(v=>el.innerHTML+=`<option>${v}</option>`)}
+render();}
+function render(){if(!D)return;const q=document.getElementById('q').value.toLowerCase(),c=document.getElementById('cat').value,s=document.getElementById('st').value;
+document.getElementById('projects').innerHTML=D.projects.filter(p=>(!q||p.name.toLowerCase().includes(q))&&(!c||p.category===c)&&(!s||p.status===s)).map(p=>`<article class="card project" onclick="detail('${p.id}')"><div class="top"><div class="icon">${p.icon}</div><span class="status">${p.status}</span></div><div class="name">${p.name}</div><div class="cat">${p.category}</div><div class="nums"><div><b>${p.users_label}</b><small>usuarios</small></div><div><b>${p.sales}</b><small>ventas</small></div><div><b>${eur(p.revenue)}</b><small>ingresos</small></div></div><div class="metric">${p.metric}</div><div class="next">Siguiente: ${p.next}</div></article>`).join('')||'<p>Sin resultados.</p>'}
+function detail(id){const p=D.projects.find(x=>x.id===id),d=document.getElementById('detail');d.innerHTML=`<div class="icon">${p.icon}</div><h2 style="font-size:24px;margin-top:12px">${p.name}</h2><p class="sub">${p.category} · ${p.status}</p><div class="nums"><div><b>${p.users_label}</b><small>usuarios registrados</small></div><div><b>${p.sales}</b><small>ventas</small></div><div><b>${eur(p.revenue)}</b><small>dinero generado</small></div>${p.outreach?`<div><b>${p.outreach}</b><small>contactos enviados</small></div>`:''}</div><p>${p.metric}</p><p><b>Siguiente palanca:</b> ${p.next}</p><p><a href="${p.url}" target="_blank" rel="noopener">Abrir proyecto ↗</a></p><button onclick="this.closest('dialog').close()">Cerrar</button>`;d.showModal()}
+load();setInterval(load,60000);
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+</script></body></html>
