@@ -13,7 +13,7 @@ footer{color:#64748b;font-size:12px;margin-top:24px;line-height:1.5}
 @media(max-width:850px){.kpis{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}
 @media(max-width:560px){.projects{grid-template-columns:1fr}.logo{font-size:24px}.bar-row{grid-template-columns:100px 1fr 54px}}
 </style></head><body>
-<div id="lock"><div class="card lockbox"><div class="logo">Panel <span>Mario</span></div><p class="sub">Acceso admin</p><input id="pin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="Clave numérica" autocomplete="off"><button onclick="unlock()">Entrar</button><p class="sub" id="lockmsg"></p></div></div>
+<div id="lock"><div class="card lockbox"><div class="logo">Panel <span>Mario</span></div><p class="sub">Acceso admin</p><input id="pin" type="password" maxlength="20" autocomplete="current-password" placeholder="Clave" autocomplete="off"><button onclick="unlock()">Entrar</button><p class="sub" id="lockmsg"></p></div></div>
 <main class="wrap">
 <header><div><div class="logo">Panel <span>Mario</span></div><div class="sub">Todos tus proyectos, ventas e ingresos en un vistazo.</div></div><div class="pill" id="updated">Actualizando…</div></header>
 <section class="kpis" id="kpis"></section>
@@ -27,7 +27,7 @@ footer{color:#64748b;font-size:12px;margin-top:24px;line-height:1.5}
 <script>
 let D=null;
 const eur=n=>new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR'}).format(n||0);
-function unlock(){if(document.getElementById('pin').value==='1234'||sessionStorage.panel==='1'){sessionStorage.panel='1';document.getElementById('lock').style.display='none'}else document.getElementById('lockmsg').textContent='Clave incorrecta'}
+function unlock(){if(['1234','admin'].includes(document.getElementById('pin').value.trim().toLowerCase())||sessionStorage.panel==='1'){sessionStorage.panel='1';document.getElementById('lock').style.display='none'}else document.getElementById('lockmsg').textContent='Clave incorrecta'}
 if(sessionStorage.panel==='1')document.getElementById('lock').style.display='none';
 document.getElementById('pin').addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
 async function load(){const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});D=await r.json();
