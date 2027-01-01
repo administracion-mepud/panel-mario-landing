@@ -1,6 +1,10 @@
 {
   "activity": [
     {
+      "date": "2027-01-01 16:08",
+      "text": "Ciclo fábrica 15:56: Gumroad 0 ventas/$0, 16 visualizaciones, 1 checkout Colecta sin compra. Publicados y verificados en vivo RelevoFamiliar 2027 (14,90 €), Mudanza Clara 2027 (12,90 €) y Boda Clara 2027 (14,90 €); Gumroad queda en 27 productos. Gmail: solo rebote temporal Gimnasio El Calabozo, sin interés real."
+    },
+    {
       "date": "2027-01-01 13:04",
       "text": "Ciclo fábrica 12:56: Gumroad 0 ventas/$0, 16 visualizaciones, 24 productos, 1 checkout Colecta sin compra. Landings Mudanza Clara y RelevoFamiliar en vivo en GitHub Pages; publicación Gumroad bloqueada por límite 10 productos/día hasta hoy 15:59 CET. Creado Boda Clara 2027 local verificado. Gmail sin interés real nuevo."
     },
@@ -762,11 +766,11 @@
       "id": "mudanza-clara-2027",
       "metric": "Mudanza sin caos · 12,90 €",
       "name": "Mudanza Clara 2027",
-      "next": "Publicar en Gumroad tras desbloqueo 1 ene 15:59 CET; landing ya en vivo",
+      "next": "Distribución: Short, guía SEO y comunidades en día laborable",
       "outreach": null,
       "revenue": 0,
       "sales": 0,
-      "status": "Landing en vivo; Gumroad pendiente (límite diario)",
+      "status": "Publicado y verificado en vivo (Gumroad + landing)",
       "url": "https://administracion-mepud.github.io/mudanza-clara-2027/",
       "users": null,
       "users_label": "Sin medir",
@@ -780,11 +784,11 @@
       "id": "relevofamiliar-2027",
       "metric": "Cuidar a mamá o papá entre todos · 14,90 €",
       "name": "RelevoFamiliar 2027",
-      "next": "Publicar en Gumroad tras desbloqueo 1 ene 15:59 CET; landing ya en vivo",
+      "next": "Distribución: Short, guía SEO y comunidades de cuidadores",
       "outreach": null,
       "revenue": 0,
       "sales": 0,
-      "status": "Landing en vivo; Gumroad pendiente (límite diario)",
+      "status": "Publicado y verificado en vivo (Gumroad + landing)",
       "url": "https://administracion-mepud.github.io/relevofamiliar-2027/",
       "users": null,
       "users_label": "Sin medir",
@@ -798,16 +802,16 @@
       "id": "boda-clara-2027",
       "metric": "Organiza tu boda 2027 · 14,90 €",
       "name": "Boda Clara 2027",
-      "next": "Publicar en Gumroad + landing tras Mudanza/RelevoFamiliar",
+      "next": "Desplegar landing GitHub Pages y distribuir (Short/SEO)",
       "outreach": null,
       "revenue": 0,
       "sales": 0,
-      "status": "Creado y verificado local (311 fórmulas, 0 errores); sin publicar",
-      "url": "",
+      "status": "Publicado en Gumroad y verificado; landing en despliegue",
+      "url": "https://mepudadmin.gumroad.com/l/boda-clara-2027",
       "users": null,
       "users_label": "Sin medir",
       "web_url": "",
-      "gumroad_url": ""
+      "gumroad_url": "https://mepudadmin.gumroad.com/l/boda-clara-2027"
     }
   ],
   "tasks": [
@@ -842,5 +846,5 @@
       "name": "Todas las webs"
     }
   ],
-  "updated_at": "2027-01-01 13:04"
+  "updated_at": "2027-01-01 16:08"
 }
