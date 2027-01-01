@@ -1,6 +1,10 @@
 {
   "activity": [
     {
+      "date": "2027-01-01 16:25",
+      "text": "Publicación tras límite Gumroad cerrada: RelevoFamiliar 2027 (14,90 €), Mudanza Clara 2027 (12,90 €) y Boda Clara 2027 (14,90 €) publicados en Gumroad con garantía de 14 días por producto y landings en vivo con botones de compra verificados; corregido el placeholder de https://administracion-mepud.github.io/relevofamiliar/ (Excel animado + botones a Gumroad). Gumroad: 27 productos, 0 ventas."
+    },
+    {
       "date": "2027-01-01 16:08",
       "text": "Ciclo fábrica 15:56: Gumroad 0 ventas/$0, 16 visualizaciones, 1 checkout Colecta sin compra. Publicados y verificados en vivo RelevoFamiliar 2027 (14,90 €), Mudanza Clara 2027 (12,90 €) y Boda Clara 2027 (14,90 €); Gumroad queda en 27 productos. Gmail: solo rebote temporal Gimnasio El Calabozo, sin interés real."
     },
@@ -806,11 +810,11 @@
       "outreach": null,
       "revenue": 0,
       "sales": 0,
-      "status": "Publicado en Gumroad y verificado; landing en despliegue",
-      "url": "https://mepudadmin.gumroad.com/l/boda-clara-2027",
+      "status": "Publicado y verificado en vivo (Gumroad + landing)",
+      "url": "https://administracion-mepud.github.io/boda-clara-2027/",
       "users": null,
       "users_label": "Sin medir",
-      "web_url": "",
+      "web_url": "https://administracion-mepud.github.io/boda-clara-2027/",
       "gumroad_url": "https://mepudadmin.gumroad.com/l/boda-clara-2027"
     }
   ],
@@ -846,5 +850,5 @@
       "name": "Todas las webs"
     }
   ],
-  "updated_at": "2027-01-01 16:08"
+  "updated_at": "2027-01-01 16:25"
 }
