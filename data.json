@@ -1,6 +1,10 @@
 {
   "activity": [
     {
+      "date": "2027-01-01 19:13",
+      "text": "Ciclo fábrica 18:56: Gumroad 0 ventas/$0, 16 visualizaciones, sin correos nuevos desde 16:25. Nuevo activo diversificado Viaje Claro 2027 (12,90 €, 514 fórmulas verificadas) publicado y verificado en Gumroad + landing GitHub Pages con guía SEO; Gumroad queda en 28 productos. Webs Boda/Mudanza/RelevoFamiliar/Panel/Colecta en vivo OK."
+    },
+    {
       "date": "2027-01-01 16:25",
       "text": "Publicación tras límite Gumroad cerrada: RelevoFamiliar 2027 (14,90 €), Mudanza Clara 2027 (12,90 €) y Boda Clara 2027 (14,90 €) publicados en Gumroad con garantía de 14 días por producto y landings en vivo con botones de compra verificados; corregido el placeholder de https://administracion-mepud.github.io/relevofamiliar/ (Excel animado + botones a Gumroad). Gumroad: 27 productos, 0 ventas."
     },
@@ -806,7 +810,7 @@
       "id": "boda-clara-2027",
       "metric": "Organiza tu boda 2027 · 14,90 €",
       "name": "Boda Clara 2027",
-      "next": "Desplegar landing GitHub Pages y distribuir (Short/SEO)",
+      "next": "Distribuir: Short/SEO y captación en día laborable",
       "outreach": null,
       "revenue": 0,
       "sales": 0,
@@ -816,6 +820,24 @@
       "users_label": "Sin medir",
       "web_url": "https://administracion-mepud.github.io/boda-clara-2027/",
       "gumroad_url": "https://mepudadmin.gumroad.com/l/boda-clara-2027"
+    },
+    {
+      "category": "Plantilla Excel",
+      "color": "#0369a1",
+      "icon": "🧭",
+      "id": "viaje-claro-2027",
+      "metric": "Planifica tu viaje sin sustos · 12,90 €",
+      "name": "Viaje Claro 2027",
+      "next": "Distribuir: Short/SEO y captación en día laborable",
+      "outreach": null,
+      "revenue": 0,
+      "sales": 0,
+      "status": "Publicado y verificado en vivo (Gumroad + landing)",
+      "url": "https://administracion-mepud.github.io/viaje-claro-2027/",
+      "users": null,
+      "users_label": "Sin medir",
+      "web_url": "https://administracion-mepud.github.io/viaje-claro-2027/",
+      "gumroad_url": "https://mepudadmin.gumroad.com/l/viaje-claro-2027"
     }
   ],
   "tasks": [
@@ -850,5 +872,5 @@
       "name": "Todas las webs"
     }
   ],
-  "updated_at": "2027-01-01 16:25"
+  "updated_at": "2027-01-01T19:13:00+01:00"
 }
