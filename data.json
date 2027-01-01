@@ -590,16 +590,16 @@
    "icon": "🐾",
    "color": "#f472b6",
    "metric": "Planificador mascota 12,90 €",
-   "status": "Preparado · en cola Gumroad",
-   "url": null,
-   "web_url": null,
-   "gumroad_url": null,
+   "status": "Publicado · Gumroad + web",
+   "url": "https://administracion-mepud.github.io/mascota-al-dia/",
+   "web_url": "https://administracion-mepud.github.io/mascota-al-dia/",
+   "gumroad_url": "https://mepudadmin.gumroad.com/l/mascota-al-dia-2027",
    "users": null,
    "users_label": "Sin medir",
    "sales": 0,
    "revenue": 0,
    "outreach": null,
-   "next": "Publicar + enlazar MascotaClara"
+   "next": "Enlazar MascotaClara + captación"
   },
   {
    "id": "la-escalera",
@@ -670,5 +670,5 @@
    "name": "Todas las webs"
   }
  ],
- "updated_at": "2027-01-01 07:04"
+ "updated_at": "2027-01-01 10:27"
 }
