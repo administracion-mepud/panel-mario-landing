@@ -1,6 +1,10 @@
 {
   "activity": [
     {
+      "date": "2027-01-01 22:30",
+      "text": "Ciclo fábrica 21:56: Gumroad 0 ventas/$0, 29 productos tras publicar, 1 vista hoy desde GitHub Pages (España), Gmail sin interés nuevo (solo marketing Netlify). Nuevo activo diversificado Coche Claro 2027 (9,90 €, 513 fórmulas verificadas) publicado y verificado en Gumroad + landing/guía GitHub Pages. Webs Viaje/Panel (41→42)/Colecta logo oficial/Boda en vivo OK. Sin correos (festivo, 20/20 hoy)."
+    },
+    {
       "date": "2027-01-01 19:13",
       "text": "Ciclo fábrica 18:56: Gumroad 0 ventas/$0, 16 visualizaciones, sin correos nuevos desde 16:25. Nuevo activo diversificado Viaje Claro 2027 (12,90 €, 514 fórmulas verificadas) publicado y verificado en Gumroad + landing GitHub Pages con guía SEO; Gumroad queda en 28 productos. Webs Boda/Mudanza/RelevoFamiliar/Panel/Colecta en vivo OK."
     },
@@ -630,16 +634,16 @@
       "icon": "🐾",
       "color": "#f472b6",
       "metric": "Planificador mascota 12,90 €",
-      "status": "Preparado · en cola Gumroad",
-      "url": null,
-      "web_url": null,
-      "gumroad_url": null,
+      "status": "Publicado en Gumroad + landing",
+      "url": "https://administracion-mepud.github.io/mascota-al-dia/",
+      "web_url": "https://administracion-mepud.github.io/mascota-al-dia/",
+      "gumroad_url": "https://mepudadmin.gumroad.com/l/mascota-al-dia-2027",
       "users": null,
       "users_label": "Sin medir",
       "sales": 0,
       "revenue": 0,
       "outreach": null,
-      "next": "Publicar + enlazar MascotaClara"
+      "next": "Distribuir: SEO/Short y cross-sell MascotaClara"
     },
     {
       "id": "la-escalera",
@@ -838,6 +842,24 @@
       "users_label": "Sin medir",
       "web_url": "https://administracion-mepud.github.io/viaje-claro-2027/",
       "gumroad_url": "https://mepudadmin.gumroad.com/l/viaje-claro-2027"
+    },
+    {
+      "category": "Plantilla Excel",
+      "color": "#b45309",
+      "icon": "🚗",
+      "id": "coche-claro-2027",
+      "metric": "Coste real €/km, consumo e ITV · 9,90 €",
+      "name": "Coche Claro 2027",
+      "next": "Distribuir: Short/SEO y captación en día laborable",
+      "outreach": null,
+      "revenue": 0,
+      "sales": 0,
+      "status": "Publicado y verificado en vivo (Gumroad + landing)",
+      "url": "https://administracion-mepud.github.io/coche-claro-2027/",
+      "users": null,
+      "users_label": "Sin medir",
+      "web_url": "https://administracion-mepud.github.io/coche-claro-2027/",
+      "gumroad_url": "https://mepudadmin.gumroad.com/l/coche-claro-2027"
     }
   ],
   "tasks": [
@@ -872,5 +894,5 @@
       "name": "Todas las webs"
     }
   ],
-  "updated_at": "2027-01-01T19:13:00+01:00"
+  "updated_at": "2027-01-01T22:30:00+01:00"
 }
