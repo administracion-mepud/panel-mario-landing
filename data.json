@@ -572,16 +572,16 @@
    "icon": "🥗",
    "color": "#84cc16",
    "metric": "Menú semanal 9,90 €",
-   "status": "Preparado · en cola Gumroad",
-   "url": null,
-   "web_url": null,
-   "gumroad_url": null,
+   "status": "Publicado · Gumroad + web",
+   "url": "https://administracion-mepud.github.io/semana-sabrosa/",
+   "web_url": "https://administracion-mepud.github.io/semana-sabrosa/",
+   "gumroad_url": "https://mepudadmin.gumroad.com/l/semana-sabrosa",
    "users": null,
    "users_label": "Sin medir",
    "sales": 0,
    "revenue": 0,
    "outreach": null,
-   "next": "Publicar Gumroad + web GitHub Pages"
+   "next": "Short + guía SEO menú semanal; cross-sell HogarClaro"
   },
   {
    "id": "mascota-al-dia",
@@ -670,5 +670,5 @@
    "name": "Todas las webs"
   }
  ],
- "updated_at": "2026-12-31 13:48"
+ "updated_at": "2027-01-01 07:04"
 }
