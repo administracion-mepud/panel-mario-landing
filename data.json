@@ -1,6 +1,10 @@
 {
  "activity": [
   {
+   "date": "2027-01-02 11:23",
+   "text": "Ventas SaaS diarias: Gumroad 33 productos, 0 ventas/$0, 18 vistas periodo, 0 suscripciones; Gmail sin interés real (solo marketing Netlify y rebote temporal Turnia). Colecta cuentas en la nube PROBADAS en vivo (crear cuenta, confirmar correo, guardar donante+donativo 20 €, salir y recuperar, aislamiento entre 2 entidades OK). 12 correos Colecta enviados hoy verificados en Enviados (78/100 contactadas, seguimiento 09/01). Turnia: tablas nube creadas, app aún sin conectar; lista 30/30 completada."
+  },
+  {
    "date": "2027-01-02 10:09",
    "text": "Ciclo fábrica 09:56: Gumroad 0 ventas/$0, 32 productos antes de publicar, 18 vistas periodo, Gmail sin correos nuevos desde 06:56, Colecta en vivo en colecta-landing. Nuevo activo diversificado Empleo Claro 2027 (9,90 €, 220 fórmulas verificadas) publicado en Gumroad + landing/guía GitHub Pages. Sin correos (sábado)."
   },
@@ -356,10 +360,10 @@
    "color": "#34d399",
    "icon": "🤲",
    "id": "colecta",
-   "metric": "Entidad 12 €/mes · Gumroad activo",
+   "metric": "Entidad 12 €/mes · Gumroad activo · nube probada",
    "name": "Colecta",
-   "next": "Vender a saco: completar 100 entidades, nurture semanal",
-   "outreach": "66/100 contactadas",
+   "next": "Completar 100 entidades, responder interesados, nurture 6/7/8/9 ene",
+   "outreach": "78/100 contactadas",
    "revenue": 0,
    "sales": 0,
    "status": "Vendiendo",
@@ -376,7 +380,7 @@
    "id": "turnia",
    "metric": "Equipo 19 €/mes · Negocio 39 €/mes",
    "name": "Turnia",
-   "next": "Captación negocios en tandas",
+   "next": "Conectar app a nube (tablas listas) y ampliar lista negocios",
    "outreach": "30/30 contactados",
    "revenue": 0,
    "sales": 0,
@@ -978,5 +982,5 @@
    "name": "Todas las webs"
   }
  ],
- "updated_at": "2027-01-02T10:09:00+01:00"
+ "updated_at": "2027-01-02T11:23:00+01:00"
 }
