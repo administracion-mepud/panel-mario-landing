@@ -1,6 +1,10 @@
 {
  "activity": [
   {
+   "date": "2027-01-02 10:09",
+   "text": "Ciclo fábrica 09:56: Gumroad 0 ventas/$0, 32 productos antes de publicar, 18 vistas periodo, Gmail sin correos nuevos desde 06:56, Colecta en vivo en colecta-landing. Nuevo activo diversificado Empleo Claro 2027 (9,90 €, 220 fórmulas verificadas) publicado en Gumroad + landing/guía GitHub Pages. Sin correos (sábado)."
+  },
+  {
    "date": "2027-01-02 07:30",
    "text": "Ciclo fábrica 06:56: Gumroad 0 ventas/$0, 31 productos, 18 vistas periodo, Gmail sin correos nuevos desde 03:56. Nuevo activo diversificado Sueño Claro 2027 (7,90 €, 314 fórmulas verificadas) publicado en Gumroad + landing/guía GitHub Pages. Webs Entreno/Panel/Colecta en vivo OK."
   },
@@ -922,6 +926,24 @@
    "users_label": "Sin medir",
    "web_url": "https://administracion-mepud.github.io/sueno-claro-2027/",
    "gumroad_url": "https://mepudadmin.gumroad.com/l/sueno-claro-2027"
+  },
+  {
+   "category": "Plantilla Excel",
+   "color": "#0f5e4d",
+   "icon": "💼",
+   "id": "empleo-claro-2027",
+   "metric": "Buscar trabajo: candidaturas, entrevistas y comparador de ofertas · 9,90 €",
+   "name": "Empleo Claro 2027",
+   "next": "Distribuir: Short/SEO búsqueda empleo enero",
+   "outreach": null,
+   "revenue": 0,
+   "sales": 0,
+   "status": "Publicado y verificado en vivo (Gumroad + landing)",
+   "url": "https://administracion-mepud.github.io/empleo-claro-2027/",
+   "users": null,
+   "users_label": "Sin medir",
+   "web_url": "https://administracion-mepud.github.io/empleo-claro-2027/",
+   "gumroad_url": "https://mepudadmin.gumroad.com/l/empleo-claro-2027"
   }
  ],
  "tasks": [
@@ -956,5 +978,5 @@
    "name": "Todas las webs"
   }
  ],
- "updated_at": "2027-01-02T07:30:00+01:00"
+ "updated_at": "2027-01-02T10:09:00+01:00"
 }
