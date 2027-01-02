@@ -1,5 +1,5 @@
 {
- "activity": [
+ "activity": [ { "date": "2027-01-02 04:08", "text": "Ciclo fábrica 03:58: Gumroad 0 ventas/$0, 2 vistas hoy/17 en periodo, Gmail sin interés nuevo desde 00:56. Nuevo activo Entreno Claro 2027 publicado en Gumroad (9,90 €, 31 productos) + landing y guía GitHub Pages; panel 44 proyectos." },
   {
    "date": "2027-01-02 01:15",
    "text": "Ciclo fábrica 00:56: Gumroad 0 ventas/$0, 29 productos, 1 vista hoy desde GitHub Pages (España), Gmail sin interés nuevo. Nuevo activo diversificado Estudio Claro 2027 (7,90 €, 405 fórmulas verificadas) publicado en Gumroad + landing/guía GitHub Pages. Webs Coche/Viaje/Panel/Colecta en vivo OK."
@@ -881,7 +881,7 @@
    "users": null,
    "users_label": "Sin medir",
    "web_url": "https://administracion-mepud.github.io/estudio-claro-2027/",
-   "gumroad_url": "https://mepudadmin.gumroad.com/l/estudio-claro-2027"
+   "gumroad_url": "https://mepudadmin.gumroad.com/l/estudio-claro-2027" }, { "category": "Plantilla Excel", "color": "#15803d", "icon": "🏋️", "id": "entreno-claro-2027", "metric": "Registro de fuerza: progresión, marcas y peso · 9,90 €", "name": "Entreno Claro 2027", "next": "Distribuir: Short/SEO y captación en día laborable", "outreach": null, "revenue": 0, "sales": 0, "status": "Publicado y verificado en vivo (Gumroad + landing)", "url": "https://administracion-mepud.github.io/entreno-claro-2027/", "users": null, "users_label": "Sin medir", "web_url": "https://administracion-mepud.github.io/entreno-claro-2027/", "gumroad_url": "https://mepudadmin.gumroad.com/l/entreno-claro-2027"
   }
  ],
  "tasks": [
@@ -916,5 +916,5 @@
    "name": "Todas las webs"
   }
  ],
- "updated_at": "2027-01-02T01:15:00+01:00"
+ "updated_at": "2027-01-02T04:08:00+01:00"
 }
